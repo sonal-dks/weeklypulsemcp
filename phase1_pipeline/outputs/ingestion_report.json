@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-09T14:14:40.826783+00:00",
+  "generated_at_utc": "2026-11-16T13:56:15.110356+00:00",
   "phase": "Phase 1.1: Data Ingestion",
   "status": "pass",
   "raw_json_path": "phase1_pipeline/outputs/raw_reviews.json",
@@ -10,48 +10,48 @@
     "skipped_existing_review_id": 0,
     "skipped_duplicate_in_batch": 0
   },
-  "min_review_date": "2026-10-09",
-  "max_review_date": "2026-11-08",
+  "min_review_date": "2026-10-16",
+  "max_review_date": "2026-11-15",
   "sample_records": [
     {
-      "review_id": "0144f11a-4152-415d-bfd0-d6809d2be82c",
-      "rating": 5,
-      "text": "Best app",
-      "date": "2026-11-08",
+      "review_id": "4f5185aa-eb13-4842-b39d-4827f3dcdd4c",
+      "rating": 1,
+      "text": "CUSTOMER SUPPORT EXPERIENCE VERY BAD 😞",
+      "date": "2026-11-15",
       "helpful_count": 0,
-      "ingested_at": "2026-11-09T14:14:40.778430+00:00"
+      "ingested_at": "2026-11-16T13:56:15.065396+00:00"
     },
     {
-      "review_id": "05f2b559-3ace-45d2-8bb5-36e7253e50f6",
+      "review_id": "60fad335-d900-4abd-bacb-2dd2d2f43a3c",
+      "rating": 5,
+      "text": "એક્સપિરિયન્સ બહુ સારો છે પણ ગ્રો એક વાપરવી થોડી અઘરી પડે છે",
+      "date": "2026-11-15",
+      "helpful_count": 0,
+      "ingested_at": "2026-11-16T13:56:15.065414+00:00"
+    },
+    {
+      "review_id": "ccbacca0-1ea0-4663-a232-494e08bf1746",
       "rating": 5,
       "text": "good",
-      "date": "2026-11-08",
+      "date": "2026-11-15",
       "helpful_count": 0,
-      "ingested_at": "2026-11-09T14:14:40.778444+00:00"
+      "ingested_at": "2026-11-16T13:56:15.065420+00:00"
     },
     {
-      "review_id": "f3810b75-fcff-411d-81a0-0e4dc6a3b319",
+      "review_id": "6c2870f1-992e-4346-9de7-a2b5f010e837",
+      "rating": 2,
+      "text": "This app is cutting literally ₹200 brokerage per f&O Buy, Sell. I am counting from 11 Nov 2026 to 14 Nov, this app has already cut ₹4,000 brokerage in 20 orders. This is a Robbery app.",
+      "date": "2026-11-15",
+      "helpful_count": 1,
+      "ingested_at": "2026-11-16T13:56:15.065434+00:00"
+    },
+    {
+      "review_id": "f79e8dc1-17ad-4127-b281-337ddc76752f",
       "rating": 5,
-      "text": "An easy and friendly app",
-      "date": "2026-11-08",
+      "text": "super",
+      "date": "2026-11-15",
       "helpful_count": 0,
-      "ingested_at": "2026-11-09T14:14:40.778451+00:00"
-    },
-    {
-      "review_id": "7ac34022-edf0-48f3-a72f-5e86f0175a24",
-      "rating": 1,
-      "text": "manual bank verification not available",
-      "date": "2026-11-08",
-      "helpful_count": 0,
-      "ingested_at": "2026-11-09T14:14:40.778458+00:00"
-    },
-    {
-      "review_id": "f4d295b8-c0d6-40ba-bb8a-3c8f3e8d5413",
-      "rating": 5,
-      "text": "good service",
-      "date": "2026-11-08",
-      "helpful_count": 0,
-      "ingested_at": "2026-11-09T14:14:40.778462+00:00"
+      "ingested_at": "2026-11-16T13:56:15.065439+00:00"
     }
   ]
 }
