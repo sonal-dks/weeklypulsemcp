@@ -1,274 +1,274 @@
 {
   "sample": [
     {
+      "reason": "short_text_lt_5_words",
+      "review_id": "f429a877-2b7a-4a55-8b0d-3c1cb11de8dd",
+      "rating": 4,
+      "text": "very good app",
+      "date": "2026-11-22",
+      "helpful_count": 0,
+      "ingested_at": "2026-11-23T16:23:06.483309+00:00"
+    },
+    {
       "reason": "non_english",
-      "review_id": "538146f3-4c7c-43a8-b065-7da8952129d5",
+      "review_id": "5a53cb41-b659-47d4-bb46-cfaa75bd1ccd",
+      "rating": 1,
+      "text": "grow app me jab SL ORDER lagate hai us time target aur stoploss ek hi saath nahi aata hai. ye update aana chahiye.",
+      "date": "2026-11-22",
+      "helpful_count": 0,
+      "ingested_at": "2026-11-23T16:23:06.483305+00:00"
+    },
+    {
+      "reason": "non_english",
+      "review_id": "028705a4-1d0c-4960-aeaf-332f0038eb81",
+      "rating": 4,
+      "text": "good",
+      "date": "2026-11-22",
+      "helpful_count": 1,
+      "ingested_at": "2026-11-23T16:23:06.483299+00:00"
+    },
+    {
+      "reason": "non_english",
+      "review_id": "26c1ae4c-d2a9-4209-b32f-c65aad4ce6b0",
+      "rating": 4,
+      "text": "good",
+      "date": "2026-11-22",
+      "helpful_count": 0,
+      "ingested_at": "2026-11-23T16:23:06.483297+00:00"
+    },
+    {
+      "reason": "non_english",
+      "review_id": "7e851d5a-822d-4926-ab20-e404938ecdd2",
       "rating": 5,
       "text": "good",
-      "date": "2026-11-15",
+      "date": "2026-11-22",
       "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065712+00:00"
+      "ingested_at": "2026-11-23T16:23:06.483293+00:00"
     },
     {
       "reason": "non_english",
-      "review_id": "6cf1d9ee-5f8a-48b5-b695-736bfba9aabe",
-      "rating": 5,
-      "text": "good service",
-      "date": "2026-11-15",
-      "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065709+00:00"
-    },
-    {
-      "reason": "non_english",
-      "review_id": "857895f6-a339-4005-95d8-b2085df66f81",
-      "rating": 5,
-      "text": "my life changer",
-      "date": "2026-11-15",
-      "helpful_count": 1,
-      "ingested_at": "2026-11-16T13:56:15.065705+00:00"
-    },
-    {
-      "reason": "non_english",
-      "review_id": "ab6dc3e0-4e10-43b2-820b-dfb107380e42",
+      "review_id": "2c16cde1-693e-4a94-bcaa-a15cfb6f3077",
       "rating": 4,
-      "text": "ok",
-      "date": "2026-11-15",
+      "text": "good brokerage bhi sahi hai",
+      "date": "2026-11-22",
       "helpful_count": 1,
-      "ingested_at": "2026-11-16T13:56:15.065701+00:00"
+      "ingested_at": "2026-11-23T16:23:06.483291+00:00"
     },
     {
       "reason": "short_text_lt_5_words",
-      "review_id": "43b0a4de-95cd-4914-97d0-dd0870fa6fc8",
-      "rating": 4,
-      "text": "Good App",
-      "date": "2026-11-15",
+      "review_id": "9039e73b-e245-4eda-9915-b2966b9a449a",
+      "rating": 5,
+      "text": "easy to operate",
+      "date": "2026-11-22",
       "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065698+00:00"
+      "ingested_at": "2026-11-23T16:23:06.483287+00:00"
     },
     {
-      "reason": "short_text_lt_5_words",
-      "review_id": "8a245eb7-7c84-4007-8be8-5cfd0948bdaf",
+      "reason": "non_english",
+      "review_id": "5239ad1d-e37e-41a3-bad9-ca2989ee4ee8",
       "rating": 5,
-      "text": "great app",
-      "date": "2026-11-15",
+      "text": "👍🏻",
+      "date": "2026-11-22",
       "helpful_count": 1,
-      "ingested_at": "2026-11-16T13:56:15.065694+00:00"
-    },
-    {
-      "reason": "short_text_lt_5_words",
-      "review_id": "5901df8f-e927-44ac-8410-778a434b24c5",
-      "rating": 5,
-      "text": "very useful",
-      "date": "2026-11-15",
-      "helpful_count": 1,
-      "ingested_at": "2026-11-16T13:56:15.065669+00:00"
+      "ingested_at": "2026-11-23T16:23:06.483284+00:00"
     },
     {
       "reason": "non_english",
-      "review_id": "e9f15486-e41b-4c71-8f97-34f16e2bbe81",
+      "review_id": "274de5f5-2cec-43e2-bf1a-8f871b46077b",
       "rating": 5,
-      "text": "very nice 🙂👍",
-      "date": "2026-11-15",
+      "text": "nice app",
+      "date": "2026-11-22",
       "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065661+00:00"
+      "ingested_at": "2026-11-23T16:23:06.483282+00:00"
     },
     {
       "reason": "non_english",
-      "review_id": "187cf851-c058-42ca-90b2-ef4a8754679e",
-      "rating": 5,
-      "text": "let's keep growing 🥳",
-      "date": "2026-11-15",
-      "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065657+00:00"
-    },
-    {
-      "reason": "non_english",
-      "review_id": "41c4360a-aef8-4cec-b30e-c335f814934a",
-      "rating": 1,
-      "text": "balar app kau use korben na bokarage charge basi thik withdrawal day na aii game ta akhoni baned kora uhit",
-      "date": "2026-11-15",
-      "helpful_count": 1,
-      "ingested_at": "2026-11-16T13:56:15.065653+00:00"
-    },
-    {
-      "reason": "non_english",
-      "review_id": "fa70fbf7-c901-4d8a-85c7-1761910fa7d3",
-      "rating": 5,
-      "text": "nice aap 😍",
-      "date": "2026-11-15",
-      "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065646+00:00"
-    },
-    {
-      "reason": "non_english",
-      "review_id": "343dfdef-6b34-478b-93b9-bfddd77fc779",
+      "review_id": "290c191a-d11e-4d9f-82a7-b9c38951ee39",
       "rating": 5,
       "text": "good",
-      "date": "2026-11-15",
+      "date": "2026-11-22",
       "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065642+00:00"
+      "ingested_at": "2026-11-23T16:23:06.483278+00:00"
     },
     {
       "reason": "non_english",
-      "review_id": "e77dae9c-ea35-4010-9fe8-6edc7fbc1ee8",
-      "rating": 1,
-      "text": "sahi hai lekin I'd login hone me problem aya hai",
-      "date": "2026-11-15",
-      "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065638+00:00"
-    },
-    {
-      "reason": "non_english",
-      "review_id": "0913429b-4345-4ca9-82aa-5535f579ea09",
+      "review_id": "a8418d9b-372a-427a-85ee-8b50c266bb1d",
       "rating": 5,
-      "text": "exilent 👍🏻🫀🔥🔥🔥",
-      "date": "2026-11-15",
+      "text": "nice",
+      "date": "2026-11-22",
       "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065633+00:00"
+      "ingested_at": "2026-11-23T16:23:06.483276+00:00"
     },
     {
       "reason": "non_english",
-      "review_id": "dfc2f5c3-cb17-4593-b5cf-852ca270c549",
+      "review_id": "e7eadeb1-b6a4-4c03-907f-0c23a7b073ab",
+      "rating": 5,
+      "text": "trust",
+      "date": "2026-11-22",
+      "helpful_count": 0,
+      "ingested_at": "2026-11-23T16:23:06.483273+00:00"
+    },
+    {
+      "reason": "non_english",
+      "review_id": "8ea87525-9f70-4685-85f2-944c0562a6da",
+      "rating": 5,
+      "text": "best aap",
+      "date": "2026-11-22",
+      "helpful_count": 1,
+      "ingested_at": "2026-11-23T16:23:06.483271+00:00"
+    },
+    {
+      "reason": "short_text_lt_5_words",
+      "review_id": "77615a34-c048-4325-94a1-cb9c8cd3b2b5",
+      "rating": 5,
+      "text": "very nice to Good",
+      "date": "2026-11-22",
+      "helpful_count": 0,
+      "ingested_at": "2026-11-23T16:23:06.483268+00:00"
+    },
+    {
+      "reason": "non_english",
+      "review_id": "bec23fa6-5caa-4471-9c4e-c8fb63df7c0b",
       "rating": 5,
       "text": "best",
-      "date": "2026-11-15",
-      "helpful_count": 1,
-      "ingested_at": "2026-11-16T13:56:15.065629+00:00"
-    },
-    {
-      "reason": "non_english",
-      "review_id": "3b0f6b64-200e-49b9-bd4a-42096e0c6aca",
-      "rating": 5,
-      "text": "Excellent & user Friendly",
-      "date": "2026-11-15",
-      "helpful_count": 1,
-      "ingested_at": "2026-11-16T13:56:15.065626+00:00"
+      "date": "2026-11-22",
+      "helpful_count": 0,
+      "ingested_at": "2026-11-23T16:23:06.483265+00:00"
     },
     {
       "reason": "short_text_lt_5_words",
-      "review_id": "0bf01259-7e3e-4f3c-a9c0-fedf0b0cc433",
-      "rating": 1,
-      "text": "beat app",
-      "date": "2026-11-15",
-      "helpful_count": 1,
-      "ingested_at": "2026-11-16T13:56:15.065622+00:00"
+      "review_id": "05d2acb3-c108-4f04-99f4-b554eb328e4f",
+      "rating": 5,
+      "text": "trust worthy app",
+      "date": "2026-11-22",
+      "helpful_count": 0,
+      "ingested_at": "2026-11-23T16:23:06.483262+00:00"
     },
     {
       "reason": "short_text_lt_5_words",
-      "review_id": "e7efd8a1-836e-485e-a422-8abfe90d5503",
-      "rating": 3,
-      "text": "love this app",
-      "date": "2026-11-15",
-      "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065619+00:00"
-    },
-    {
-      "reason": "non_english",
-      "review_id": "37d0b6df-76d5-4fb1-b872-2ba0403d5542",
+      "review_id": "8f14ea06-67d5-4d06-921e-ba499f941b3f",
       "rating": 5,
-      "text": "ossom",
-      "date": "2026-11-15",
+      "text": "good app",
+      "date": "2026-11-22",
       "helpful_count": 1,
-      "ingested_at": "2026-11-16T13:56:15.065615+00:00"
+      "ingested_at": "2026-11-23T16:23:06.483259+00:00"
     },
     {
-      "reason": "non_english",
-      "review_id": "ecc242c0-579c-4a8c-a563-274351881b50",
+      "reason": "short_text_lt_5_words",
+      "review_id": "65072c98-d99b-4ba7-b712-1b72ba6e2426",
       "rating": 5,
-      "text": "Log in 🤨",
-      "date": "2026-11-15",
-      "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065612+00:00"
+      "text": "nice trading app",
+      "date": "2026-11-22",
+      "helpful_count": 1,
+      "ingested_at": "2026-11-23T16:23:06.483256+00:00"
     },
     {
       "reason": "non_english",
-      "review_id": "cadbc5c7-fd6e-43d8-b272-366d0ba62b4b",
+      "review_id": "55646021-ae35-4cd2-bd77-95562dd08ea8",
+      "rating": 4,
+      "text": "good",
+      "date": "2026-11-22",
+      "helpful_count": 0,
+      "ingested_at": "2026-11-23T16:23:06.483249+00:00"
+    },
+    {
+      "reason": "non_english",
+      "review_id": "e01b40f7-54ab-4766-8dcb-cde980803de3",
+      "rating": 5,
+      "text": "very good 👍",
+      "date": "2026-11-22",
+      "helpful_count": 0,
+      "ingested_at": "2026-11-23T16:23:06.483247+00:00"
+    },
+    {
+      "reason": "short_text_lt_5_words",
+      "review_id": "7e359945-f32c-4897-97f9-52aa60d9bd07",
+      "rating": 5,
+      "text": "Currently Winning",
+      "date": "2026-11-22",
+      "helpful_count": 1,
+      "ingested_at": "2026-11-23T16:23:06.483243+00:00"
+    },
+    {
+      "reason": "short_text_lt_5_words",
+      "review_id": "0369bcda-7fec-4016-93ec-74b5643582d9",
+      "rating": 5,
+      "text": "good and smooth",
+      "date": "2026-11-22",
+      "helpful_count": 1,
+      "ingested_at": "2026-11-23T16:23:06.483240+00:00"
+    },
+    {
+      "reason": "short_text_lt_5_words",
+      "review_id": "ed5d260b-5f6f-4098-b421-b3fd4dfa847b",
+      "rating": 4,
+      "text": "sometimes glitched",
+      "date": "2026-11-22",
+      "helpful_count": 0,
+      "ingested_at": "2026-11-23T16:23:06.483237+00:00"
+    },
+    {
+      "reason": "non_english",
+      "review_id": "f2348717-6f3e-4b13-90b0-0cefa6cd785b",
       "rating": 5,
       "text": "best",
-      "date": "2026-11-15",
-      "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065608+00:00"
+      "date": "2026-11-22",
+      "helpful_count": 1,
+      "ingested_at": "2026-11-23T16:23:06.483234+00:00"
     },
     {
       "reason": "non_english",
-      "review_id": "50ba7084-6d9f-4e63-bb11-84d90a308d32",
+      "review_id": "bf643b58-0dcc-4015-a774-b7266da14337",
       "rating": 5,
-      "text": "super app",
-      "date": "2026-11-15",
+      "text": "good",
+      "date": "2026-11-22",
       "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065600+00:00"
-    },
-    {
-      "reason": "non_english",
-      "review_id": "27c55d79-0ce4-465c-b78f-3d6e2ec6cdf5",
-      "rating": 5,
-      "text": "wonderful 😘",
-      "date": "2026-11-15",
-      "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065596+00:00"
-    },
-    {
-      "reason": "non_english",
-      "review_id": "ea2eea32-1b25-45f8-9158-f45f5b1cdc70",
-      "rating": 4,
-      "text": "so good",
-      "date": "2026-11-15",
-      "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065592+00:00"
-    },
-    {
-      "reason": "non_english",
-      "review_id": "6dc568f8-acea-4a97-81b0-7a7d177512a5",
-      "rating": 5,
-      "text": "good one",
-      "date": "2026-11-15",
-      "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065572+00:00"
+      "ingested_at": "2026-11-23T16:23:06.483231+00:00"
     },
     {
       "reason": "short_text_lt_5_words",
-      "review_id": "96df1388-5509-438d-a44e-744e12fce3c2",
-      "rating": 5,
-      "text": "nice app thank you",
-      "date": "2026-11-15",
-      "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065569+00:00"
-    },
-    {
-      "reason": "non_english",
-      "review_id": "ddff4792-2603-4b60-8d46-815ab1eeb5d9",
+      "review_id": "693ebbc7-abf5-48b2-97d4-77a13482a993",
       "rating": 4,
-      "text": "best app",
-      "date": "2026-11-15",
+      "text": "very good experience",
+      "date": "2026-11-22",
       "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065564+00:00"
+      "ingested_at": "2026-11-23T16:23:06.483229+00:00"
     },
     {
       "reason": "non_english",
-      "review_id": "ba1d1458-511a-4cb5-9c9a-dac4a480a023",
+      "review_id": "b6280815-08db-4953-8ea8-491deced0d37",
       "rating": 5,
       "text": "good",
-      "date": "2026-11-15",
-      "helpful_count": 1,
-      "ingested_at": "2026-11-16T13:56:15.065561+00:00"
+      "date": "2026-11-22",
+      "helpful_count": 0,
+      "ingested_at": "2026-11-23T16:23:06.483226+00:00"
     },
     {
       "reason": "non_english",
-      "review_id": "9c53881d-46e2-4e39-b846-36884d48e215",
+      "review_id": "f6dcea44-61ba-4233-94d9-6633358fd0c3",
       "rating": 5,
-      "text": "verry good 👍",
-      "date": "2026-11-15",
+      "text": "good",
+      "date": "2026-11-22",
       "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065557+00:00"
+      "ingested_at": "2026-11-23T16:23:06.483223+00:00"
     },
     {
       "reason": "non_english",
-      "review_id": "7b63f59d-c801-450d-b7d6-3a85341e7649",
+      "review_id": "5498e412-d686-4583-b639-b804abd4d7bf",
       "rating": 5,
-      "text": "exlent",
-      "date": "2026-11-15",
+      "text": "good",
+      "date": "2026-11-22",
       "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065553+00:00"
+      "ingested_at": "2026-11-23T16:23:06.483220+00:00"
+    },
+    {
+      "reason": "non_english",
+      "review_id": "82ca2f1d-862a-4211-98fc-b0d465828bd5",
+      "rating": 4,
+      "text": "super to use",
+      "date": "2026-11-22",
+      "helpful_count": 0,
+      "ingested_at": "2026-11-23T16:23:06.483218+00:00"
     }
   ]
 }

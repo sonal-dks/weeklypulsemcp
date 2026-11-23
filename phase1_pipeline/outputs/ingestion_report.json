@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-16T13:56:15.110356+00:00",
+  "generated_at_utc": "2026-11-23T16:23:06.521058+00:00",
   "phase": "Phase 1.1: Data Ingestion",
   "status": "pass",
   "raw_json_path": "phase1_pipeline/outputs/raw_reviews.json",
@@ -10,48 +10,48 @@
     "skipped_existing_review_id": 0,
     "skipped_duplicate_in_batch": 0
   },
-  "min_review_date": "2026-10-16",
-  "max_review_date": "2026-11-15",
+  "min_review_date": "2026-10-23",
+  "max_review_date": "2026-11-22",
   "sample_records": [
     {
-      "review_id": "4f5185aa-eb13-4842-b39d-4827f3dcdd4c",
-      "rating": 1,
-      "text": "CUSTOMER SUPPORT EXPERIENCE VERY BAD 😞",
-      "date": "2026-11-15",
-      "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065396+00:00"
-    },
-    {
-      "review_id": "60fad335-d900-4abd-bacb-2dd2d2f43a3c",
+      "review_id": "2aabf3fe-9303-414a-8b10-76cb4617a2d6",
       "rating": 5,
-      "text": "એક્સપિરિયન્સ બહુ સારો છે પણ ગ્રો એક વાપરવી થોડી અઘરી પડે છે",
-      "date": "2026-11-15",
+      "text": "nicely done 👍👍👍👍",
+      "date": "2026-11-22",
       "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065414+00:00"
+      "ingested_at": "2026-11-23T16:23:06.483060+00:00"
     },
     {
-      "review_id": "ccbacca0-1ea0-4663-a232-494e08bf1746",
+      "review_id": "72c44443-f884-47f4-8196-8ef8f37bf3db",
       "rating": 5,
       "text": "good",
-      "date": "2026-11-15",
+      "date": "2026-11-22",
       "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065420+00:00"
+      "ingested_at": "2026-11-23T16:23:06.483076+00:00"
     },
     {
-      "review_id": "6c2870f1-992e-4346-9de7-a2b5f010e837",
-      "rating": 2,
-      "text": "This app is cutting literally ₹200 brokerage per f&O Buy, Sell. I am counting from 11 Nov 2026 to 14 Nov, this app has already cut ₹4,000 brokerage in 20 orders. This is a Robbery app.",
-      "date": "2026-11-15",
-      "helpful_count": 1,
-      "ingested_at": "2026-11-16T13:56:15.065434+00:00"
+      "review_id": "545c3b5a-dc3b-4fb0-8357-8a9605aa4111",
+      "rating": 4,
+      "text": "good👍",
+      "date": "2026-11-22",
+      "helpful_count": 0,
+      "ingested_at": "2026-11-23T16:23:06.483081+00:00"
     },
     {
-      "review_id": "f79e8dc1-17ad-4127-b281-337ddc76752f",
+      "review_id": "f6d9e22b-3a88-4f4e-9c1d-79320b08b6df",
       "rating": 5,
       "text": "super",
-      "date": "2026-11-15",
+      "date": "2026-11-22",
       "helpful_count": 0,
-      "ingested_at": "2026-11-16T13:56:15.065439+00:00"
+      "ingested_at": "2026-11-23T16:23:06.483084+00:00"
+    },
+    {
+      "review_id": "3ad06c69-9375-4dc8-a886-74b50fd08870",
+      "rating": 1,
+      "text": "Very worst experience on groow team account closer procedure very critical",
+      "date": "2026-11-22",
+      "helpful_count": 1,
+      "ingested_at": "2026-11-23T16:23:06.483091+00:00"
     }
   ]
 }
