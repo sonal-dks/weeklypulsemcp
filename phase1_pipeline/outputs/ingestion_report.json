@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-23T16:23:06.521058+00:00",
+  "generated_at_utc": "2026-11-30T17:20:22.728795+00:00",
   "phase": "Phase 1.1: Data Ingestion",
   "status": "pass",
   "raw_json_path": "phase1_pipeline/outputs/raw_reviews.json",
@@ -10,48 +10,48 @@
     "skipped_existing_review_id": 0,
     "skipped_duplicate_in_batch": 0
   },
-  "min_review_date": "2026-10-23",
-  "max_review_date": "2026-11-22",
+  "min_review_date": "2026-10-28",
+  "max_review_date": "2026-11-29",
   "sample_records": [
     {
-      "review_id": "2aabf3fe-9303-414a-8b10-76cb4617a2d6",
-      "rating": 5,
-      "text": "nicely done 👍👍👍👍",
-      "date": "2026-11-22",
-      "helpful_count": 0,
-      "ingested_at": "2026-11-23T16:23:06.483060+00:00"
-    },
-    {
-      "review_id": "72c44443-f884-47f4-8196-8ef8f37bf3db",
+      "review_id": "ad073f20-38e8-40a0-86b7-2c67cbefb807",
       "rating": 5,
       "text": "good",
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "helpful_count": 0,
-      "ingested_at": "2026-11-23T16:23:06.483076+00:00"
+      "ingested_at": "2026-11-30T17:20:22.689796+00:00"
     },
     {
-      "review_id": "545c3b5a-dc3b-4fb0-8357-8a9605aa4111",
-      "rating": 4,
-      "text": "good👍",
-      "date": "2026-11-22",
-      "helpful_count": 0,
-      "ingested_at": "2026-11-23T16:23:06.483081+00:00"
-    },
-    {
-      "review_id": "f6d9e22b-3a88-4f4e-9c1d-79320b08b6df",
+      "review_id": "59276f8c-212c-4363-8778-c13f296d4781",
       "rating": 5,
-      "text": "super",
-      "date": "2026-11-22",
+      "text": "ok",
+      "date": "2026-11-29",
       "helpful_count": 0,
-      "ingested_at": "2026-11-23T16:23:06.483084+00:00"
+      "ingested_at": "2026-11-30T17:20:22.689809+00:00"
     },
     {
-      "review_id": "3ad06c69-9375-4dc8-a886-74b50fd08870",
-      "rating": 1,
-      "text": "Very worst experience on groow team account closer procedure very critical",
-      "date": "2026-11-22",
-      "helpful_count": 1,
-      "ingested_at": "2026-11-23T16:23:06.483091+00:00"
+      "review_id": "a9130fe8-3c03-42a0-a670-c11bf7186443",
+      "rating": 5,
+      "text": "i started june 05/06/2021 beautiful 🤩 memories",
+      "date": "2026-11-29",
+      "helpful_count": 0,
+      "ingested_at": "2026-11-30T17:20:22.689817+00:00"
+    },
+    {
+      "review_id": "c114a917-95c5-40c4-b467-2c4739dbf33f",
+      "rating": 5,
+      "text": "very nice app",
+      "date": "2026-11-29",
+      "helpful_count": 0,
+      "ingested_at": "2026-11-30T17:20:22.689821+00:00"
+    },
+    {
+      "review_id": "28fe0358-793e-48e4-8d16-8dc406394765",
+      "rating": 5,
+      "text": "nice",
+      "date": "2026-11-29",
+      "helpful_count": 0,
+      "ingested_at": "2026-11-30T17:20:22.689825+00:00"
     }
   ]
 }
