@@ -1,0 +1,23 @@
+{
+  "date": "December-W2-2026",
+  "weekly_pulse": {
+    "themes": [
+      "Fees",
+      "Trading",
+      "Support"
+    ],
+    "quotes": [
+      "scam app...they charged 1500 rs more for only brokerage charges for just 3trades...and doesn't mention charges fully on statement they hide"
+    ],
+    "action_ideas": [
+      "Redesign the trade statement to transparently itemize all brokerage and ancillary fees before execution.",
+      "Implement an upfront fee calculator to prevent unexpected charges during high-frequency trading sessions.",
+      "Launch an immediate review of hidden brokerage charges to restore customer trust and platform transparency."
+    ]
+  },
+  "fee_scenario": "",
+  "explanation_bullets": [],
+  "source_links": [],
+  "last_checked": "December-W2-2026",
+  "fee_funds": []
+}

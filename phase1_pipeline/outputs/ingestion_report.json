@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-07T17:33:32.330243+00:00",
+  "generated_at_utc": "2026-12-14T23:12:48.168008+00:00",
   "phase": "Phase 1.1: Data Ingestion",
   "status": "pass",
   "raw_json_path": "phase1_pipeline/outputs/raw_reviews.json",
@@ -10,48 +10,48 @@
     "skipped_existing_review_id": 0,
     "skipped_duplicate_in_batch": 0
   },
-  "min_review_date": "2026-11-03",
-  "max_review_date": "2026-12-06",
+  "min_review_date": "2026-11-10",
+  "max_review_date": "2026-12-13",
   "sample_records": [
     {
-      "review_id": "9b667eda-f4d1-4048-b2b8-2af36bd480d3",
+      "review_id": "285e5661-2bb3-4963-964c-fb704d6725ed",
       "rating": 5,
-      "text": "nice 👍",
-      "date": "2026-12-06",
+      "text": "use to very essy",
+      "date": "2026-12-13",
       "helpful_count": 0,
-      "ingested_at": "2026-12-07T17:33:32.297938+00:00"
+      "ingested_at": "2026-12-14T23:12:48.125034+00:00"
     },
     {
-      "review_id": "1f01f381-ba95-472e-8f1d-74c372db8197",
+      "review_id": "3490324b-2a44-4b9c-bca0-b4abfe15585c",
       "rating": 5,
       "text": "good",
-      "date": "2026-12-06",
+      "date": "2026-12-13",
       "helpful_count": 0,
-      "ingested_at": "2026-12-07T17:33:32.297954+00:00"
+      "ingested_at": "2026-12-14T23:12:48.125047+00:00"
     },
     {
-      "review_id": "9c84f1b4-ba90-4c8c-8c5e-b30f95c66063",
+      "review_id": "1a39b042-1645-4e7e-90b5-ff988ca491d5",
       "rating": 5,
-      "text": "good",
-      "date": "2026-12-06",
+      "text": "excelet",
+      "date": "2026-12-13",
       "helpful_count": 0,
-      "ingested_at": "2026-12-07T17:33:32.297958+00:00"
+      "ingested_at": "2026-12-14T23:12:48.125052+00:00"
     },
     {
-      "review_id": "1a101f8f-a0d7-4645-909a-caab402cb363",
-      "rating": 5,
-      "text": "😎😎😎😎",
-      "date": "2026-12-06",
-      "helpful_count": 0,
-      "ingested_at": "2026-12-07T17:33:32.297961+00:00"
+      "review_id": "4e7b975c-d27e-49d0-a5be-475713c90411",
+      "rating": 1,
+      "text": "Due to groww app, my phone showing rooted device in banking app. after uninstalling this app, now rooted device notification gone and now able to use banking app. plz resolve this issue ASAP",
+      "date": "2026-12-13",
+      "helpful_count": 1,
+      "ingested_at": "2026-12-14T23:12:48.125063+00:00"
     },
     {
-      "review_id": "9028db1e-c0c7-479f-96e9-7512c9e381e4",
+      "review_id": "ea3d972a-435c-4830-873c-a9357b789a3a",
       "rating": 5,
-      "text": "it is really easy to invest through it the ui is so simple and the customer support is also great 👍",
-      "date": "2026-12-06",
+      "text": "good interface",
+      "date": "2026-12-13",
       "helpful_count": 0,
-      "ingested_at": "2026-12-07T17:33:32.297969+00:00"
+      "ingested_at": "2026-12-14T23:12:48.125068+00:00"
     }
   ]
 }
