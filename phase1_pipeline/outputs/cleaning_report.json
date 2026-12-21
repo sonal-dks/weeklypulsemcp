@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-14T23:13:02.116418+00:00",
+  "generated_at_utc": "2026-12-21T13:28:02.787994+00:00",
   "phase": "Phase 1.2: Cleaning, Deduplication, and Spam Filtering",
   "status": "pass",
   "raw_count": 4000,
-  "processed_count": 846,
-  "omitted_count": 3154,
+  "processed_count": 840,
+  "omitted_count": 3160,
   "reasons": {
-    "non_english": 2589,
-    "short_text_lt_5_words": 565
+    "non_english": 2612,
+    "short_text_lt_5_words": 548
   },
   "processed_json_path": "phase1_pipeline/outputs/processed_reviews.json",
   "omitted_json_path": "phase1_pipeline/outputs/omitted_reviews.json"

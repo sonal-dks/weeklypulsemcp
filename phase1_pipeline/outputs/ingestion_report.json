@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T23:12:48.168008+00:00",
+  "generated_at_utc": "2026-12-21T13:27:48.558860+00:00",
   "phase": "Phase 1.1: Data Ingestion",
   "status": "pass",
   "raw_json_path": "phase1_pipeline/outputs/raw_reviews.json",
@@ -10,48 +10,48 @@
     "skipped_existing_review_id": 0,
     "skipped_duplicate_in_batch": 0
   },
-  "min_review_date": "2026-11-10",
-  "max_review_date": "2026-12-13",
+  "min_review_date": "2026-11-16",
+  "max_review_date": "2026-12-20",
   "sample_records": [
     {
-      "review_id": "285e5661-2bb3-4963-964c-fb704d6725ed",
+      "review_id": "c366c869-a3b1-4736-b4b7-14f6698ae3bb",
       "rating": 5,
-      "text": "use to very essy",
-      "date": "2026-12-13",
+      "text": "nice",
+      "date": "2026-12-20",
       "helpful_count": 0,
-      "ingested_at": "2026-12-14T23:12:48.125034+00:00"
+      "ingested_at": "2026-12-21T13:27:48.515088+00:00"
     },
     {
-      "review_id": "3490324b-2a44-4b9c-bca0-b4abfe15585c",
+      "review_id": "42587910-20df-445f-9a64-a966053b781b",
+      "rating": 5,
+      "text": "love it",
+      "date": "2026-12-20",
+      "helpful_count": 0,
+      "ingested_at": "2026-12-21T13:27:48.515103+00:00"
+    },
+    {
+      "review_id": "4a1887a5-e945-4035-a9e8-0d5578f9747e",
       "rating": 5,
       "text": "good",
-      "date": "2026-12-13",
+      "date": "2026-12-20",
       "helpful_count": 0,
-      "ingested_at": "2026-12-14T23:12:48.125047+00:00"
+      "ingested_at": "2026-12-21T13:27:48.515108+00:00"
     },
     {
-      "review_id": "1a39b042-1645-4e7e-90b5-ff988ca491d5",
+      "review_id": "01f6faef-c051-497f-8c9b-ec42cfe8dc94",
       "rating": 5,
-      "text": "excelet",
-      "date": "2026-12-13",
+      "text": "good👍👍💯",
+      "date": "2026-12-20",
       "helpful_count": 0,
-      "ingested_at": "2026-12-14T23:12:48.125052+00:00"
+      "ingested_at": "2026-12-21T13:27:48.515113+00:00"
     },
     {
-      "review_id": "4e7b975c-d27e-49d0-a5be-475713c90411",
-      "rating": 1,
-      "text": "Due to groww app, my phone showing rooted device in banking app. after uninstalling this app, now rooted device notification gone and now able to use banking app. plz resolve this issue ASAP",
-      "date": "2026-12-13",
-      "helpful_count": 1,
-      "ingested_at": "2026-12-14T23:12:48.125063+00:00"
-    },
-    {
-      "review_id": "ea3d972a-435c-4830-873c-a9357b789a3a",
+      "review_id": "89bf80c4-4a07-4e72-bcaa-978ce310f0a5",
       "rating": 5,
-      "text": "good interface",
-      "date": "2026-12-13",
-      "helpful_count": 0,
-      "ingested_at": "2026-12-14T23:12:48.125068+00:00"
+      "text": "Groww is a very user-friendly and reliable investment platform. The app has a clean interface and is easy to use, even for beginners. Stock market information, portfolio tracking, and investment options are well organized. Overall, a great experience. Highly recommended!",
+      "date": "2026-12-20",
+      "helpful_count": 5,
+      "ingested_at": "2026-12-21T13:27:48.515127+00:00"
     }
   ]
 }
